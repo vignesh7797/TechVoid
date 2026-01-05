@@ -104,8 +104,8 @@ export default function SolutionsFuturisticPage() {
             key={i}
             className="absolute w-2 h-2 bg-cyan-400 rounded-full"
             animate={{
-              x: [Math.random() * window.innerWidth, Math.random() * window.innerWidth],
-              y: [Math.random() * window.innerHeight, Math.random() * window.innerHeight],
+              x: [Math.random() * 1920, Math.random() * 1920],
+              y: [Math.random() * 1080, Math.random() * 1080],
               opacity: [0, 1, 0],
             }}
             transition={{
