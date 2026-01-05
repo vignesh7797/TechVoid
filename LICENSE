@@ -1,0 +1,245 @@
+# TechVoid Template License Agreement
+
+**Version 1.0 - Effective January 2026**
+
+## 1. License Grant
+
+This license agreement ("Agreement") is between you (the "Licensee") and TechVoid ("Licensor") for the TechVoid template (the "Template").
+
+### 1.1 Single Project License
+
+Upon purchase, you are granted a **non-exclusive, non-transferable license** to use the Template for:
+
+✅ **ONE (1) website or web application** (the "Project")
+✅ Personal projects
+✅ Commercial projects
+✅ Client projects (one client project per license)
+
+### 1.2 What You CAN Do
+
+- ✅ Use the Template to create one website
+- ✅ Modify and customize the Template
+- ✅ Use for commercial purposes
+- ✅ Use for client projects (one license = one client)
+- ✅ Remove or modify credits/attributions
+- ✅ Create derivative works for your single project
+
+### 1.3 What You CANNOT Do
+
+- ❌ Resell or redistribute the Template (modified or unmodified)
+- ❌ Share the Template files with others
+- ❌ Use for multiple projects (requires multiple licenses)
+- ❌ Create a competing template or theme
+- ❌ Sub-license the Template
+- ❌ Make the Template available for download
+- ❌ Include in open-source projects where source is publicly available
+- ❌ Use in template marketplaces or template builders
+
+## 2. Multiple Projects
+
+If you want to use the Template for multiple projects, you must purchase a separate license for each project.
+
+**Examples:**
+- 2 client websites = 2 licenses required
+- 1 personal + 1 client website = 2 licenses required
+- Multiple pages on one website = 1 license (allowed)
+
+## 3. Ownership
+
+### 3.1 Template Ownership
+
+The Template, including all code, design, graphics, and documentation, remains the exclusive property of the Licensor. This license does not transfer any ownership rights to you.
+
+### 3.2 Your Work
+
+You own the final website/application you create using the Template, including your customizations, content, and modifications. However, you do not own the underlying Template code.
+
+## 4. Support & Updates
+
+### 4.1 Support
+
+- Email support for 6 months from purchase date
+- Response time: 24-48 hours (business days)
+- Support covers: Installation help, bug reports, clarification questions
+- Support does NOT cover: Customization requests, third-party integrations, server issues
+
+### 4.2 Updates
+
+- Free updates for 6 months from purchase date
+- Updates include: Bug fixes, security patches, documentation improvements
+- New features may be included at Licensor's discretion
+- You must download updates manually from your account
+
+## 5. Warranty Disclaimer
+
+THE TEMPLATE IS PROVIDED "AS IS" WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT.
+
+### 5.1 No Guarantee
+
+The Licensor does not guarantee that:
+- The Template will be error-free
+- The Template will work with all hosting environments
+- The Template will meet your specific requirements
+- The Template will be compatible with all third-party services
+
+### 5.2 Your Responsibility
+
+You are responsible for:
+- Testing the Template before deployment
+- Ensuring compatibility with your hosting environment
+- Backing up your work
+- Maintaining your website security
+- Complying with all applicable laws and regulations
+
+## 6. Limitation of Liability
+
+IN NO EVENT SHALL THE LICENSOR BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) ARISING OUT OF THE USE OR INABILITY TO USE THE TEMPLATE.
+
+### 6.1 Maximum Liability
+
+The Licensor's maximum liability shall not exceed the amount paid for the Template license.
+
+## 7. Refund Policy
+
+### 7.1 Eligibility
+
+Refunds may be requested within **14 days** of purchase if:
+- The Template has a critical bug that cannot be fixed
+- The Template is not as described in the product listing
+- You have not started customizing the Template
+
+### 7.2 Non-Refundable
+
+Refunds will NOT be issued if:
+- You've customized the Template
+- You don't like the design (review demos before purchase)
+- You're unable to customize it (not a defect)
+- You purchased the wrong license type
+- You've downloaded the files more than 3 times
+- More than 14 days have passed since purchase
+
+### 7.3 Refund Process
+
+To request a refund:
+1. Email support@techvoid-template.com
+2. Provide order number and reason
+3. Allow 5-7 business days for review
+4. If approved, refund processed within 10 business days
+
+## 8. Termination
+
+### 8.1 Automatic Termination
+
+This license automatically terminates if you:
+- Violate any terms of this Agreement
+- Redistribute the Template
+- Use the Template for more projects than licensed
+
+### 8.2 Upon Termination
+
+Upon termination, you must:
+- Stop using the Template
+- Remove the Template from any websites
+- Delete all copies of the Template files
+
+### 8.3 Survival
+
+Your completed project may remain online if you were in compliance at the time of creation.
+
+## 9. Third-Party Code
+
+The Template uses the following third-party libraries:
+
+- **Next.js** - MIT License
+- **React** - MIT License
+- **Tailwind CSS** - MIT License
+- **Framer Motion** - MIT License
+- **Lucide React** - ISC License
+- **TypeScript** - Apache 2.0 License
+
+These libraries retain their original licenses. Refer to their respective documentation for license details.
+
+## 10. Attribution
+
+While not required, attribution is appreciated:
+
+**Optional Credit:**
+```html
+<!-- Template by TechVoid - https://techvoid-template.com -->
+```
+
+You may remove this credit if desired.
+
+## 11. Changes to License
+
+The Licensor reserves the right to modify this license agreement. Changes will:
+- Not affect existing licenses retroactively
+- Be communicated via email to license holders
+- Take effect for new purchases only
+
+## 12. Governing Law
+
+This Agreement shall be governed by and construed in accordance with the laws of [Your Jurisdiction], without regard to its conflict of law provisions.
+
+Any disputes arising under this Agreement shall be resolved through:
+1. Good faith negotiation
+2. Mediation (if negotiation fails)
+3. Arbitration (if mediation fails)
+
+## 13. Entire Agreement
+
+This Agreement constitutes the entire agreement between you and the Licensor regarding the Template and supersedes all prior agreements and understandings.
+
+## 14. Severability
+
+If any provision of this Agreement is found to be unenforceable or invalid, that provision shall be limited or eliminated to the minimum extent necessary so that the Agreement shall otherwise remain in full force and effect.
+
+## 15. Contact Information
+
+**For License Questions:**
+Email: license@techvoid-template.com
+
+**For Technical Support:**
+Email: support@techvoid-template.com
+
+**For Refund Requests:**
+Email: refunds@techvoid-template.com
+
+**Business Address:**
+[Your Business Name]
+[Your Address]
+[City, State, ZIP]
+[Country]
+
+---
+
+## Quick Reference
+
+| Action | Allowed | License Type |
+|--------|---------|--------------|
+| Use for 1 website | ✅ Yes | Single |
+| Use for 2 websites | ❌ No* | Need 2 licenses |
+| Modify code | ✅ Yes | Single |
+| Remove credits | ✅ Yes | Single |
+| Client project | ✅ Yes | Single (1 client) |
+| Resell template | ❌ No | Not allowed |
+| Share files | ❌ No | Not allowed |
+| Open source project | ❌ No | Not allowed |
+
+**Multiple Projects?** Purchase additional licenses at discounted rates.
+
+---
+
+## License Purchase
+
+By purchasing and downloading the TechVoid template, you acknowledge that you have read, understood, and agree to be bound by the terms of this License Agreement.
+
+**Purchase Date:** [Automatically set upon purchase]  
+**License Type:** Single Project License  
+**Version:** TechVoid v1.0.0
+
+---
+
+**© 2026 TechVoid. All rights reserved.**
+
+*This license was last updated on January 5, 2026.*
